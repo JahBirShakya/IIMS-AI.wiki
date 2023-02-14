@@ -48,19 +48,19 @@ Agents and learning systems… “AI Spring”?
 # Foundations of AI:
 Personalities who laid the founding stone in which the AI today stands.
 ## Philosophy
-> Aristotle:Laws of mind |Ramon Llull:The Great Art |Leonardo Da Vinci |Wilhelm Schikard:Calculator |Blaise Pascal:Pascaline |Gottfried Wilhelm Leibniz |Thomas Hobbes:Artificial animal |Newell and Simon:General Problem Solver program |Alan Turing:The Turing Test |  
+> Aristotle:Laws of mind | Ramon Llull:The Great Art | Leonardo Da Vinci | Wilhelm Schikard:Calculator | Blaise Pascal:Pascaline | Gottfried Wilhelm Leibniz | Thomas Hobbes:Artificial animal | Newell and Simon:General Problem Solver program | Alan Turing:The Turing Test |  
 ## Economics
-> Adam Smith:An Inquiry into the Nature and Causes of the Wealth of Nations |Leon Walras |Ramsey |John von Neumann and Oskar Morgenstern:The Theory of Games and Economic Behavior |
+> Adam Smith:An Inquiry into the Nature and Causes of the Wealth of Nations | Leon Walras | Ramsey | John von Neumann and Oskar Morgenstern:The Theory of Games and Economic Behavior |
 ## Psychology
-> Hermann von Helmholtz and Wilhelm Wundt |William James |Frederic Barlett |
+> Hermann von Helmholtz and Wilhelm Wundt | William James |Frederic Barlett |
 ## Sociology
 > 
 ## Linguistics
-> B.F. Skinner:Verbal Behavior |Noam Chomsky:Syntactic Structures |
+> B.F. Skinner:Verbal Behavior | Noam Chomsky:Syntactic Structures |
 ## Neuroscience
-> Paul Broca:Broca's area |Camilo Golgi |Santiago Ramon y Cajal |
+> Paul Broca:Broca's area | Camilo Golgi | Santiago Ramon y Cajal |
 ## Mathematics
-> George Boole:Boolean Logic |Gottlob Frege |Gerolamo Cardano:Probability |Blaise Pascal |
+> George Boole:Boolean Logic | Gottlob Frege | Gerolamo Cardano:Probability | Blaise Pascal |
 ## Computer Science
 > Alan Turing:Heath Robinson; Colossus |Konrad Zuse:Z-3 | John Atanasoff and Clifford Berry:the ABC |
 ## Control Theory
